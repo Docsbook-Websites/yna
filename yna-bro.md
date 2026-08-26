@@ -3,6 +3,8 @@ title: YNA bro — AI-помощник по тренировкам в Telegram
 description: Что умеет YNA bro: разбирает каждую тренировку по темпу, пульсу и каденсу, замечает перегрузку и подбирает старты под цели и уровень.
 ---
 
+# YNA bro — AI-помощник в Telegram
+
 YNA bro — AI-помощник YNA, который живёт в Telegram: [@yna_bro_bot](https://t.me/yna_bro_bot). Он разбирает тренировки и отвечает на вопросы о форме и нагрузке в переписке, без отдельного интерфейса.
 
 ![Логотип YNA bro](https://welcome.yna.run/wp-content/uploads/2026/03/YNA-bro-logo.png)
